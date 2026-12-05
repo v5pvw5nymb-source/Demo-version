@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Шашлык-машлык — шашлычная и грузинская кухня в Алматы</title>
+<meta name="description" content="Шашлык-машлык: шашлычная, грузинская и европейская кухня. Живая музыка, VIP-зал, банкеты. Меню и бронь столиков в WhatsApp.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🔥%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@500;700;800&display=swap&subset=cyrillic" rel="stylesheet">
+<style>
+:root{--bg:#FAF8F5;--surface:#FFFFFF;--ink:#18181B;--muted:#6B6B72;--line:#E7E2DA;--accent:#C2410C;--accent-d:#9A3412;--tint:#F6EDE6;--r:10px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.brand{font-family:Manrope,Inter,sans-serif;letter-spacing:-.02em}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+section{padding:72px 0}
+h2{font-size:clamp(1.7rem,4vw,2.3rem);font-weight:800;line-height:1.15;margin-bottom:12px}
+.lead{color:var(--muted);max-width:56ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 22px;border-radius:999px;border:1px solid var(--ink);background:transparent;color:var(--ink);font:600 .95rem Inter,sans-serif;text-decoration:none;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.btn:hover{background:var(--ink);color:#fff}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn.primary:hover{background:var(--accent-d);border-color:var(--accent-d)}
+.btn.sm{padding:8px 16px;font-size:.85rem}
+
+header{position:sticky;top:0;z-index:20;background:rgba(250,248,245,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.brand{font-weight:800;font-size:1.2rem;text-decoration:none;color:var(--accent)}
+nav{display:flex;gap:26px}
+nav a{text-decoration:none;font-size:.92rem;font-weight:500;color:var(--muted);transition:color .2s}
+nav a:hover{color:var(--ink)}
+
+.hero{padding:72px 0 64px;border-bottom:1px solid var(--line)}
+.status{display:flex;flex-wrap:wrap;gap:8px 18px;color:var(--muted);font-size:.95rem;margin-bottom:18px}
+.status b{color:var(--ink);font-weight:600}
+h1{font-size:clamp(2.8rem,10vw,5.8rem);font-weight:800;line-height:1;color:var(--ink);margin-bottom:18px}
+.kitchen{font-size:1.15rem;margin-bottom:26px;max-width:40ch}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:32px}
+.tag{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:6px 14px;font-size:.88rem}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:0;margin-top:32px;border:1px solid var(--line);border-radius:var(--r);background:var(--surface);overflow:hidden}
+.feat{padding:22px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);margin:0 -1px -1px 0}
+.feat h3{font-size:1.02rem;font-weight:700;margin-bottom:2px}
+.feat p{color:var(--muted);font-size:.9rem}
+.note{margin-top:20px;color:var(--muted);font-size:.92rem}
+.note b{color:var(--accent);font-weight:600}
+
+#menu{background:var(--surface);border-block:1px solid var(--line)}
+.tools{display:flex;flex-direction:column;gap:14px;margin:28px 0 8px}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;scrollbar-width:thin}
+.tab{flex:none;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:8px 16px;border-radius:999px;font:500 .9rem Inter,sans-serif;cursor:pointer;transition:all .2s}
+.tab:hover{border-color:var(--ink)}
+.tab[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#fff}
+#q{width:100%;max-width:380px;padding:11px 16px;border:1px solid var(--line);border-radius:999px;background:var(--bg);font:400 .95rem Inter,sans-serif;color:var(--ink)}
+#q:focus{outline:2px solid var(--accent);border-color:transparent}
+.cat{margin-top:34px}
+.cat>h3{font-size:1.35rem;font-weight:800;padding-bottom:10px;border-bottom:1px solid var(--ink)}
+.cat .sub{margin-top:18px;font-size:.9rem;font-weight:600;color:var(--accent)}
+.item{display:flex;justify-content:space-between;align-items:baseline;gap:18px;padding:13px 0;border-bottom:1px solid var(--line)}
+.item .n{font-weight:500}
+.item .d{display:block;color:var(--muted);font-size:.85rem;margin-top:2px}
+.item .p{font-family:Manrope,sans-serif;font-weight:700;white-space:nowrap}
+.empty{margin-top:34px;color:var(--muted)}
+.menu-foot{margin-top:40px;padding:24px;background:var(--tint);border-radius:var(--r);display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
+.menu-foot p{max-width:46ch}
+
+.contact{display:grid;gap:20px;margin-top:28px}
+@media(min-width:760px){.contact{grid-template-columns:1.3fr 1fr}.tools{flex-direction:row;align-items:center;justify-content:space-between}}
+.card{border:1px solid var(--line);background:var(--surface);border-radius:var(--r);padding:28px}
+.card h3{font-size:1.2rem;font-weight:700;margin-bottom:8px}
+.card p{color:var(--muted);margin-bottom:18px}
+.phone{font-family:Manrope,sans-serif;font-weight:800;font-size:1.5rem;margin-bottom:16px}
+
+footer{padding:40px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.92rem}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px}
+footer .brand{display:block;font-size:1.1rem;margin-bottom:4px}
+footer a{display:block;text-decoration:none}
+footer a:hover{color:var(--accent)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:10px 18px;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:all .25s}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+@media(max-width:640px){nav{display:none}section{padding:56px 0}.item{gap:12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top">Шашлык-машлык</a>
+    <nav aria-label="Основная навигация">
+      <a href="#about">О месте</a>
+      <a href="#menu">Меню</a>
+      <a href="#contacts">2ГИС и контакты</a>
+    </nav>
+    <a class="btn primary sm" href="https://wa.me/77014716182?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%B1%D1%80%D0%BE%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D1%82%D1%8C%20%D1%81%D1%82%D0%BE%D0%BB%D0%B8%D0%BA%20%2F%20%D1%83%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D1%82%D1%8C%20%D0%B4%D0%B5%D1%82%D0%B0%D0%BB%D0%B8%20%D0%B2%20%C2%AB%D0%A8%D0%B0%D1%88%D0%BB%D1%8B%D0%BA-%D0%BC%D0%B0%D1%88%D0%BB%D1%8B%D0%BA%C2%BB." target="_blank" rel="noopener">WhatsApp</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div class="status"><b>Ресторан / Кафе</b><span>Средний чек ~ 6 000 ₸</span></div>
+    <h1>Шашлык-машлык</h1>
+    <p class="kitchen">Шашлычная • Грузинская кухня • Европейская кухня</p>
+    <div class="tags">
+      <span class="tag">Заказ столиков</span><span class="tag">Живая музыка</span><span class="tag">VIP-зал</span>
+      <span class="tag">Танцпол</span><span class="tag">Кабинки</span><span class="tag">Проведение банкетов</span>
+    </div>
+    <div class="cta">
+      <a class="btn primary" href="#menu">Смотреть меню</a>
+      <a class="btn wa" href="#" target="_blank" rel="noopener">Написать в WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <h2>О заведении и форматы отдыха</h2>
+    <p class="lead">От ужина вдвоём до большого банкета: выбирайте зал, который подходит вашему поводу.</p>
+    <div class="grid">
+      <div class="feat"><h3>Заказ столиков</h3><p>Бронь через WhatsApp</p></div>
+      <div class="feat"><h3>Живая музыка</h3><p>Атмосфера вечера</p></div>
+      <div class="feat"><h3>VIP-зал</h3><p>Для особых случаев</p></div>
+      <div class="feat"><h3>Танцпол</h3><p>Для праздников и вечеринок</p></div>
+      <div class="feat"><h3>Кабинки</h3><p>Уединённо и уютно</p></div>
+      <div class="feat"><h3>Проведение банкетов</h3><p>Сеты для больших компаний</p></div>
+      <div class="feat"><h3>Средний чек 6 000 ₸</h3><p>Ресторан / Кафе</p></div>
+    </div>
+    <p class="note"><b>Обслуживание / қызмет көрсету — 10%</b></p>
+  </div>
+</section>
+
+<section id="menu">
+  <div class="wrap">
+    <h2>Меню</h2>
+    <p class="lead">Цены указаны в тенге. Для брони и вопросов по блюдам напишите нам в WhatsApp.</p>
+    <div class="tools">
+      <div class="tabs" id="tabs" role="group" aria-label="Разделы меню"></div>
+      <input id="q" type="search" placeholder="Поиск по названию блюда" aria-label="Поиск по названию блюда">
+    </div>
+    <div id="list"></div>
+    <div class="menu-foot">
+      <p><b>Обслуживание / қызмет көрсету — 10%</b><br><span style="color:var(--muted)">Вопросы по меню и брони — в WhatsApp.</span></p>
+      <a class="btn primary wa" href="#" target="_blank" rel="noopener">Написать в WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<section id="contacts">
+  <div class="wrap">
+    <h2>2ГИС и контакты</h2>
+    <p class="lead">Точный адрес в Алматы и отзывы гостей — в 2ГИС.</p>
+    <div class="contact">
+      <div class="card">
+        <h3>Адрес и отзывы в 2ГИС</h3>
+        <p>Откройте карточку заведения: там адрес, как добраться и отзывы посетителей.</p>
+        <a class="btn primary" href="https://2gis.kz/almaty/geo/70000001101568084" target="_blank" rel="noopener">Открыть в 2ГИС</a>
+      </div>
+      <div class="card">
+        <h3>Бронь и вопросы</h3>
+        <div class="phone">+7 701 471 6182</div>
+        <div class="cta">
+          <a class="btn primary wa" href="#" target="_blank" rel="noopener">WhatsApp</a>
+          <button class="btn" id="copy" type="button">Скопировать номер +7 701 471 6182</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div><span class="brand">Шашлык-машлык</span>Ресторан / Кафе<br>Средний чек 6 000 ₸</div>
+    <div>
+      <a href="https://wa.me/77014716182" target="_blank" rel="noopener">WhatsApp: +7 701 471 6182</a>
+      <a href="https://2gis.kz/almaty/geo/70000001101568084" target="_blank" rel="noopener">2ГИС: адрес и отзывы</a>
+    </div>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status">Номер скопирован</div>
+
+<script>
+const PHONE="+7 701 471 6182";
+const WA="https://wa.me/77014716182?text="+encodeURIComponent("Здравствуйте! Хочу забронировать столик / уточнить детали в «Шашлык-машлык».");
+document.querySelectorAll(".wa").forEach(a=>a.href=WA);
+
+// [название, цена, описание, подраздел]
+const MENU=[
+["Выпечка",[
+["Хачапури царский / Хачапури по-царски",3490],
+["Хачапури мегрелиан / Хачапури по-мегрельски",3190],
+["Хачапури аджар / Хачапури по-аджарски",3090],
+["Ірімшік қосылған хичиндер / Хычины с сыром",1890],
+["Жасылдармен хичиндер / Хычины с зеленью",1890],
+["Картоп қосылған хичиндер / Хычины с картошкой",1990],
+["Нан нандары / Лепёшки",390],
+["Нан себеті / Хлебная корзина",990],
+["Лаваш",300]]],
+["Супы",[
+["Бозбаш",2790,"қой еті, ноқат, картоп, көк шөп / баранина, нут, картофель, зелень"],
+["Сорпа",2190],
+["Тұшпара / Пельмени",1990],
+["Құрама солянка / Солянка сборная",2190],
+["Окрошка",1990,"маусымдық / по сезону"],
+["Рамен",2290,"тауық және сиыр етімен / с курицей и говядиной"],
+["Харчо",1990],
+["Жасымық крем-сорпасы / Чечевичный крем-суп",1990],
+["Том-ям",3790],
+["Қазақша ет / Мясо по-казахски",2290]]],
+["Гарниры",[
+["Күріш / Рис",790],
+["Қуырылған картоп / Фри",990],
+["Картоп тілімдері / Картофельные дольки",1190],
+["Картоп езбесі / Картофельное пюре",990],
+["Көкөніс гриль / Овощи гриль",1190],
+["Брокколи мен түсті қырыққабат / Брокколи и цветная капуста",990]]],
+["Шашлык и сеты",[
+["Тұқымдар / Семечки",1790],
+["Қабырға",2090],
+["Антрекот",2990],
+["Спинка",2990],
+["Скумбрия",2990],
+["Сазан",3290],
+["Сёмга",4190],
+["Форель",3590],
+["Креветки",2590],
+["Сет «Семья»",21900,"грибы-1, окорочка-1, баран-1, филе-1, крылышки-1, утка-1, антрекот-1, спинка-1, люля-1, люля в оболочке-1, печень-1, лаваш, соус, картофельные дольки, овощной шашлык"],
+["Сет «Банкет»",32990,"окорочка-2, филе-2, грибы-2, утка-2, антрекот-2, крылышки-2, спинка-2, люля-2, баран-2, овощной шашлык, картофельные дольки, лаваш, соус"],
+["Сет «Друзья»",24990,"баран-3, люля-3, окорочка-3, филе-3, утка-3, крылышки-3, лаваш, соус, картофельные дольки, овощной шашлык"]]],
+["Соусы",[
+["Қызыл / Красный",390],
+["Ақ / Белый",390]]],
+["Напитки",[
+["Coca Cola 1 л",1090,"","Холодные напитки"],
+["Макси шайы / Макси чай 1 л",1390,"","Холодные напитки"],
+["Ащы шай / Фьюс ти 1 л",1290,"","Холодные напитки"],
+["Fanta 1 л",1090,"","Холодные напитки"],
+["Sprite 1 л",1090,"","Холодные напитки"],
+["Coca Cola 0,5",890,"","Холодные напитки"],
+["Ащы шай / Фьюс ти 0,5",890,"","Холодные напитки"],
+["Су / Вода 0,5",790,"","Холодные напитки"],
+["Табиғи шырын / Натуральный сок",1590,"","Холодные напитки"],
+["Үй компоты (Bizim Tarla) / Домашний компот (Bizim Tarla)",2490,"","Холодные напитки"],
+["Су / Вода 1 л",990,"","Холодные напитки"],
+["Минералды су / Минеральная вода",990,"","Холодные напитки"],
+["Боржоми",1590,"","Холодные напитки"],
+["Манго маракуйя 1 л",1890,"","Лимонады"],
+["Мохито «Қолтаңба» 1 л / Мохито «Фирменный»",1890,"","Лимонады"],
+["Моджито «Жоба» / Мохито «Разливной» 1 л",1890,"","Лимонады"],
+["Ананас 1 л",1890,"","Лимонады"],
+["Құлпынай / Клубника 1 л",1890,"","Лимонады"],
+["Киви лайм 1 л",1890,"","Лимонады"],
+["Тархун 1 л",1890,"","Лимонады"],
+["Манго 1 л",1890,"","Лимонады"],
+["Құлпынай маракуйя / Клубника маракуйя 1 л",1890,"","Лимонады"],
+["Ваниль",2790,"","Коктейли"],
+["Клубника",2790,"","Коктейли"],
+["Шоколад",2790,"","Коктейли"]]]
+];
+const fmt=n=>n.toLocaleString("ru-RU").replace(/\u00a0/g," ")+" ₸";
+const esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let cat="Все",query="";
+const tabs=document.getElementById("tabs"),list=document.getElementById("list");
+["Все",...MENU.map(m=>m[0])].forEach(name=>{
+  const b=document.createElement("button");
+  b.className="tab";b.type="button";b.textContent=name;
+  b.onclick=()=>{cat=name;render()};
+  tabs.appendChild(b);
+});
+function render(){
+  tabs.querySelectorAll(".tab").forEach(b=>b.setAttribute("aria-pressed",b.textContent===cat));
+  const q=query.trim().toLowerCase();let html="";
+  MENU.forEach(([title,items])=>{
+    if(cat!=="Все"&&cat!==title)return;
+    const rows=items.filter(i=>!q||i[0].toLowerCase().includes(q));
+    if(!rows.length)return;
+    html+=`<div class="cat"><h3>${title}</h3>`;
+    let sub="";
+    rows.forEach(([n,p,d,s])=>{
+      if(s&&s!==sub){sub=s;html+=`<div class="sub">${s}</div>`}
+      html+=`<div class="item"><div><span class="n">${esc(n)}</span>${d?`<span class="d">${esc(d)}</span>`:""}</div><div class="p">${fmt(p)}</div></div>`;
+    });
+    html+="</div>";
+  });
+  list.innerHTML=html||'<p class="empty">Ничего не найдено. Попробуйте другое название или выберите «Все».</p>';
+}
+document.getElementById("q").addEventListener("input",e=>{query=e.target.value;render()});
+render();
+
+const toast=document.getElementById("toast");
+document.getElementById("copy").onclick=async()=>{
+  try{await navigator.clipboard.writeText(PHONE)}catch(e){
+    const t=document.createElement("textarea");t.value=PHONE;document.body.appendChild(t);t.select();
+    try{document.execCommand("copy")}catch(_){}t.remove();
+  }
+  toast.classList.add("on");setTimeout(()=>toast.classList.remove("on"),1800);
+};
+</script>
+</body>
+</html>
